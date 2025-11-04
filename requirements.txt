@@ -1,0 +1,29 @@
+# DINOv3 Demo Requirements
+# Core dependencies for running DINOv3 with Hugging Face Transformers
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Hugging Face Transformers (requires 4.56.0+ for DINOv3 support)
+transformers>=4.56.0
+huggingface-hub>=0.16.0
+
+# Image Processing
+Pillow>=9.0.0
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Optional but recommended for better performance
+accelerate>=0.20.0
